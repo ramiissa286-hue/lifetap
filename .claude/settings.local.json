@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/Users/user/development/flutter/bin/dart analyze *)",
+      "Read(//Users/user/Downloads/Lifetap-backend/node.js/server/**)",
+      "Bash(node index.js)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(curl -s http://localhost:3000/api/users/login -X POST -H \"Content-Type: application/json\" -d '{\"email\":\"test\",\"password\":\"test\"}')",
+      "Bash(flutter pub *)",
+      "Bash(xcrun simctl *)",
+      "Bash(flutter run *)",
+      "Bash(node server.js)",
+      "Bash(curl -s http://localhost:3000/api/users/login -X POST -H \"Content-Type: application/json\" -d '{\"email\":\"x@x.com\",\"password\":\"x\"}')",
+      "Bash(sed -i '' \"s/'PENDING': 'Pending'/'SENT': 'Pending'/g\" /Users/user/Desktop/blood_donation_app/lib/screens/hospital/matched_donors_screen.dart)",
+      "Bash(sed -i '' \"s/status == 'PENDING'/status == 'SENT'/g\" /Users/user/Desktop/blood_donation_app/lib/screens/hospital/matched_donors_screen.dart)",
+      "Bash(sed -i '' \"s/?? 'PENDING'/?? 'SENT'/g\" /Users/user/Desktop/blood_donation_app/lib/screens/hospital/matched_donors_screen.dart)",
+      "Bash(sed -i '' \"s/m\\\\['status'\\\\] == 'PENDING'/m['status'] == 'SENT'/g\" /Users/user/Desktop/blood_donation_app/lib/screens/donor/donor_notifications_screen.dart)",
+      "Bash(pkill -f \"node index.js\")",
+      "Bash(curl -s http://localhost:3000/api/users/login -X POST -H 'Content-Type: application/json' -d '{\"email\":\"x@x.com\",\"password\":\"x\"}')",
+      "Bash(echo \"Server up: $\\(curl -s http://localhost:3000/api/users/login -X POST -H 'Content-Type: application/json' -d '{\"email\":\"x@x.com\",\"password\":\"x\"}'\\)\")",
+      "Bash(curl -s -X POST http://localhost:3000/api/users/login -H 'Content-Type: application/json' -d '{\"email\":\"testdonor123@test.com\",\"password\":\"password123\"}')",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s -X POST http://localhost:3000/api/users/login -H 'Content-Type: application/json' -d '{\"email\":\"admin@lifetap.com\",\"password\":\"Admin1234\"}')",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('role:', d['user']['role']\\)\")",
+      "Bash(flutter analyze *)",
+      "Bash(dart analyze *)",
+      "Bash(find /Users/user/Desktop/blood_donation_app -name \"*.dart\" | xargs grep -l \"supabase\" 2>/dev/null; find /Users/user/Desktop -maxdepth 3 -name \"*.js\" -o -name \"*.ts\" -o -name \"*.env*\" 2>/dev/null | grep -v blood_donation_app | head -20)",
+      "Bash(/Users/user/development/flutter/bin/flutter analyze *)",
+      "Bash(node --check \"/Users/user/Downloads/Lifetap-backend 2/node.js/server/index.js\")",
+      "Bash(node --check \"/Users/user/Downloads/Lifetap-backend 2/node.js/server/routes/verificationRoutes.js\")",
+      "Bash(node --check \"/Users/user/Downloads/Lifetap-backend 2/node.js/server/controllers/verificationController.js\")",
+      "Bash(node --check \"/Users/user/Downloads/Lifetap-backend 2/node.js/server/controllers/adminController.js\")",
+      "Bash(zip -r \"blood_donation_app.zip\" \"blood_donation_app\" --exclude \"*/build/*\" --exclude \"*/.dart_tool/*\" --exclude \"*/.idea/*\" --exclude \"*/.history/*\")"
+    ]
+  }
+}
